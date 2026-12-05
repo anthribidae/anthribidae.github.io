@@ -24,7 +24,7 @@ Tribes names according to [Bouchard _el al._ (2011)](https://zookeys.pensoft.net
 
 ---
 
-| [<img src="https://media01.symbiota.org/media/ecdysis/ASU_ASUCOB/ASUCOB0015/ASUCOB0015327_lateral_edited_1619129450.jpg" alt="Mycteis marginicollis" width="320" height="213.4">](https://ecdysis.org/collections/individual/index.php?occid=658529) | 
+| [<img src="https://media.biocollections.asu.edu/ecdysis/ASU_ASUCOB/ASUCOB0015/ASUCOB0015327_lateral_edited_1619129450.jpg" alt="Mycteis marginicollis" width="320" height="213.4">](https://ecdysis.org/collections/individual/index.php?occid=658529) | 
 |:--:| 
 |**Diversity of Mycteini.** 1.) *Mycteis marginicollis* Pascoe, lateral view. Specimens deposited at Arizona State University Biocollections (ASUCOB, ASUHIC). Images and data available at [ecdysis](https://ecdysis.org) portal and [GBIF](gbif.org). Images: Samanta Orellana.|
 
