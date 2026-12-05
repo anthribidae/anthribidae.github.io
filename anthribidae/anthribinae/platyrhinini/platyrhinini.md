@@ -87,7 +87,7 @@ Tribes names according to [Bouchard _el al._ (2011)](https://zookeys.pensoft.net
 ## _Trachytropis_ Jordan, 1904:  266
 (2 species)
 
-|[<img src="https://media.biocollections.asu.edu/ecdysis/ASU_ASUCOB/ASUCOB0023/ASUCOB0023321_lateral_edited_1651938558.jpg" alt="Trachytropis aspera" width="320" height="213.4">](https://ecdysis.org/collections/individual/index.php?occid=727942) [<img src="media.biocollections.asu.edu/ecdysis/ASU_ASUCOB/ASUCOB0023/ASUCOB0023321_dorsal_edited_1662828249.jpg" alt="Trachytropis aspera" width="320" height="213.4">](https://ecdysis.org/collections/individual/index.php?occid=727942)| 
+|[<img src="https://media.biocollections.asu.edu/ecdysis/ASU_ASUCOB/ASUCOB0023/ASUCOB0023321_lateral_edited_1651938558.jpg" alt="Trachytropis aspera" width="320" height="213.4">](https://ecdysis.org/collections/individual/index.php?occid=727942) [<img src="https://media.biocollections.asu.edu/ecdysis/ASU_ASUCOB/ASUCOB0023/ASUCOB0023321_dorsal_edited_1662828249.jpg" alt="Trachytropis aspera" width="320" height="213.4">](https://ecdysis.org/collections/individual/index.php?occid=727942)| 
 |:--:| 
 |_Trachytropis aspera_ Jordan 1.) lateral view, 2.) dorsal view. Specimen deposited at Arizona State University Biocollections (ASUCOB, ASUHIC). Images and data available at [ecdysis](https://ecdysis.org) portal and [GBIF](https://gbif.org). Images: Samanta Orellana.|
 
