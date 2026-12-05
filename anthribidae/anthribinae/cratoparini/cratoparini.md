@@ -18,7 +18,7 @@ Tribe names according to [Bouchard _el al._ (2011)](https://zookeys.pensoft.net/
 1. TOC
 {:toc}
 
-| [<img src="https://media01.symbiota.org/media/ecdysis/ASU_ASUHIC/ASUHIC0126/ASUHIC0126922_habitus_lateral-_1583285837.jpg" alt="Euparius subtesselatus Schaeffer" width="320" height="213.4">](https://ecdysis.org/collections/individual/index.php?occid=570343) 
+| [<img src="https://media.biocollections.asu.edu/ecdysis/ASU_ASUHIC/ASUHIC0126/ASUHIC0126922_habitus_lateral-_1583285837.jpg" alt="Euparius subtesselatus Schaeffer" width="320" height="213.4">](https://ecdysis.org/collections/individual/index.php?occid=570343) 
 |:--:| 
 |**Diversity of Cratoparini.** 1.) *Euparius subtesselatus* Schaeffer, lateral view. Specimens deposited at Arizona State University Biocollections (ASUCOB, ASUHIC). Images and data available at [ecdysis](https://ecdysis.org) portal and [GBIF](https://gbif.org). Images: Samanta Orellana.|
 
