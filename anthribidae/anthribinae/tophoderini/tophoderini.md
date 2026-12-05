@@ -23,7 +23,7 @@ Tribes names according to [Bouchard _el al._ (2011)](https://zookeys.pensoft.net
 
 ---
 
-|  [<img src="https://media01.symbiota.org/media/ecdysis/ASU_ASUCOB/ASUCOB0015/ASUCOB0015298_lateral_edited_1611272162.jpg" alt="Tophoderes annulatus" width="320" height="213.4">](https://ecdysis.org/collections/individual/index.php?occid=630413)
+|  [<img src="https://media.biocollections.asu.edu/ecdysis/ASU_ASUCOB/ASUCOB0015/ASUCOB0015298_lateral_edited_1611272162.jpg" alt="Tophoderes annulatus" width="320" height="213.4">](https://ecdysis.org/collections/individual/index.php?occid=630413)
 |:--:| 
 |**Diversity of Tophoderini.** 1.) *Tophoderes annulatus* Waterhouse, lateral view. Specimens deposited at Arizona State University Biocollections (ASUCOB, ASUHIC). Images and data available at [ecdysis](https://ecdysis.org) portal and [GBIF](https://gbif.org). Images: Samanta Orellana and ASUHIC. |
 
@@ -32,7 +32,7 @@ Tribes names according to [Bouchard _el al._ (2011)](https://zookeys.pensoft.net
 ## _Tophoderes_ Dejean, 1834: 236
 (11 species)
 
-| [<img src="https://media01.symbiota.org/media/ecdysis/ASU_ASUCOB/ASUCOB0015/ASUCOB0015298_lateral_edited_1611272162.jpg" alt="Tophoderes annulatus" width="320" height="213.4">](https://ecdysis.org/collections/individual/index.php?occid=630413) [<img src="https://media01.symbiota.org/media/ecdysis/ASU_ASUCOB/ASUCOB0015/ASUCOB0015298_dorsal_edited_1611272415.jpg" alt="Tophoderes annulatus" width="320" height="213.4">](https://ecdysis.org/collections/individual/index.php?occid=630413)     
+| [<img src="https://media.biocollections.asu.edu/ecdysis/ASU_ASUCOB/ASUCOB0015/ASUCOB0015298_lateral_edited_1611272162.jpg" alt="Tophoderes annulatus" width="320" height="213.4">](https://ecdysis.org/collections/individual/index.php?occid=630413) [<img src="https://media.biocollections.asu.edu/ecdysis/ASU_ASUCOB/ASUCOB0015/ASUCOB0015298_dorsal_edited_1611272415.jpg" alt="Tophoderes annulatus" width="320" height="213.4">](https://ecdysis.org/collections/individual/index.php?occid=630413)     
 |:--:| 
 |_Tophoderes annulatus_ Waterhouse: 1.) lateral view, 2. dorsal view. Specimen deposited at Arizona State University Biocollections (ASUCOB, ASUHIC). Images and data available at [ecdysis](https://ecdysis.org) portal and [GBIF](https://gbif.org). Images: Samanta Orellana.|
 
