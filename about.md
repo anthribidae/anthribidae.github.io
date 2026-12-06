@@ -8,7 +8,7 @@ nav_order: 5
 
 This site is designed to display the diversity of the group across the world, featuring specimens available in the following collections: **Arizona State University Biocollections** ([ASUCOB](https://ecdysis.org/collections/misc/collprofiles.php?collid=2), [ASUHIC](https://ecdysis.org/collections/misc/collprofiles.php?collid=1), Dr. Sangmi Lee), University of **Kansas Natural History Museum** ([KUNHM](https://biodiversity.ku.edu/entomology/collection), Dr. Zachary Falin), **American Museum of Natural History** ([AMNH](https://www.amnh.org/research/invertebrate-zoology/collections), Dr. Lee Herman), **New Zealand Arthropod Collection** ([NZAC](https://www.landcareresearch.co.nz/tools-and-resources/collections/new-zealand-arthropod-collection-nzac/), Dr. Richard Leschen, Grace Hall).
 
-For the Taxon Works|Taxon Pages version, please visit this [link](https://anthribidae.github.io/species).
+For the Taxon Works | Taxon Pages version, please visit this [link](https://anthribidae.github.io/species).
 
 Created by [Samanta Orellana](https://samantaorellana.github.io).
 
